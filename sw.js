@@ -1,4 +1,4 @@
-const CACHE_NAME = 'homemanual-shell-v1';
+const CACHE_NAME = 'homemanual-shell-v2';
 const PRECACHE_URLS = [
   './',
   './index.html',
